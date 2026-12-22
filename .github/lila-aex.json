@@ -2,5 +2,9 @@
   "versao": 1,
   "nota": "AEX por usuário: lido pela Lila. atores_agentes = contas GitHub de agentes que podem abrir demanda lila:* (pedido, não ordem); agentes = id -> harness. O dono da conta conectada na Lila é sempre permitido.",
   "atores_agentes": [],
-  "agentes": {}
+  "agentes": {
+    "cline": {
+      "harness": "cline"
+    }
+  }
 }
